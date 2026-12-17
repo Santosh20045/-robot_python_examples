@@ -1,0 +1,27 @@
+{
+    "ROS2.distro": "jazzy",
+    "python.autoComplete.extraPaths": [
+        "/home/santosh/ros2_ws/install/ros2_fundamentals_examples/lib/python3.12/site-packages",
+        "/home/santosh/ros2_ws/install/robot_python_examples/lib/python3.12/site-packages",
+        "/home/santosh/ros2_ws/install/rf/lib/python3.12/site-packages",
+        "/home/santosh/ros2_ws/install/my_robot/lib/python3.12/site-packages",
+        "/opt/ros/jazzy/opt/gz_sim_vendor/lib/python",
+        "/opt/ros/jazzy/opt/sdformat_vendor/lib/python",
+        "/opt/ros/jazzy/opt/gz_transport_vendor/lib/python",
+        "/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python",
+        "/opt/ros/jazzy/opt/gz_math_vendor/lib/python",
+        "/opt/ros/jazzy/lib/python3.12/site-packages"
+    ],
+    "python.analysis.extraPaths": [
+        "/home/santosh/ros2_ws/install/ros2_fundamentals_examples/lib/python3.12/site-packages",
+        "/home/santosh/ros2_ws/install/robot_python_examples/lib/python3.12/site-packages",
+        "/home/santosh/ros2_ws/install/rf/lib/python3.12/site-packages",
+        "/home/santosh/ros2_ws/install/my_robot/lib/python3.12/site-packages",
+        "/opt/ros/jazzy/opt/gz_sim_vendor/lib/python",
+        "/opt/ros/jazzy/opt/sdformat_vendor/lib/python",
+        "/opt/ros/jazzy/opt/gz_transport_vendor/lib/python",
+        "/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python",
+        "/opt/ros/jazzy/opt/gz_math_vendor/lib/python",
+        "/opt/ros/jazzy/lib/python3.12/site-packages"
+    ]
+}
